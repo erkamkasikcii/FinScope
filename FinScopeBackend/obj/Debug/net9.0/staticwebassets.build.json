@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "12DGazyQVfp+YB+J0uYxZA9jGuZOhy2VmeIeMsMH/lk=",
+  "Source": "FinScopeBackend",
+  "BasePath": "_content/FinScopeBackend",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
